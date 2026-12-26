@@ -9,4 +9,4 @@ A collection of data analytics projects showcasing data cleaning, exploratory da
 
 ## Projects
 
--E-commerce analysis
+| [E Commerce analysis](./E-Commerce-Analysis/) | Excel, SQL, Power BI |

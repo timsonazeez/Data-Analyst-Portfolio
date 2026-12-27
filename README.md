@@ -5,9 +5,9 @@ A collection of data analytics projects showcasing data cleaning, exploratory da
 
 ## 1. E Commerce Market Analysis
 
-## Key Areas of Analysis:
+### Key Areas of Analysis:
 
-## Tools: #### Excel, SQL, Power BI
+#### Tools: Excel, SQL, Power BI
 
 🔗 [E Commerce analysis](./E-Commerce-Analysis/)
 
